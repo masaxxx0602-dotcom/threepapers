@@ -1,5 +1,10 @@
 [
   {
+    "file": "history/20261217_0328.json",
+    "fetched_at": "2026-12-17T03:28+09:00",
+    "count": 59
+  },
+  {
     "file": "history/20261216_1216.json",
     "fetched_at": "2026-12-16T12:16+09:00",
     "count": 63
@@ -493,10 +498,5 @@
     "file": "history/20261021_1722.json",
     "fetched_at": "2026-10-21T17:22+09:00",
     "count": 60
-  },
-  {
-    "file": "history/20261021_0514.json",
-    "fetched_at": "2026-10-21T05:14+09:00",
-    "count": 62
   }
 ]
